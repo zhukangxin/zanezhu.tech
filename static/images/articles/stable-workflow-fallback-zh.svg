@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 346" role="img" aria-label="AI失败时，由节点责任人兜底" font-family="-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif">
+<title>AI失败时，由节点责任人兜底</title>
+<rect width="760" height="346" rx="14" fill="#fffdf8"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9a958a"/></marker><marker id="arrow-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f5b57"/></marker></defs>
+<text x="24" y="34" font-size="16" font-weight="600" fill="#1b1d22" text-anchor="start">AI失败时，由节点责任人兜底</text>
+<text x="24" y="54" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="start">工作流清晰，AI失败就只是一个节点的交接</text>
+<rect x="40" y="74" width="155" height="86" rx="8" fill="#ffffff" stroke="#9a958a" stroke-width="1.25"/>
+<text x="117.5" y="100" font-size="13.5" font-weight="600" fill="#1b1d22" text-anchor="middle">质量告警</text>
+<text x="117.5" y="124" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="middle">节点指标</text>
+<text x="117.5" y="142" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="middle">低于标准</text>
+<path d="M197 117H213" fill="none" stroke="#9a958a" stroke-width="1.25" marker-end="url(#arrow)"/>
+<rect x="215" y="74" width="155" height="86" rx="8" fill="#ffffff" stroke="#9a958a" stroke-width="1.25"/>
+<text x="292.5" y="100" font-size="13.5" font-weight="600" fill="#1b1d22" text-anchor="middle">定位节点</text>
+<text x="292.5" y="124" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="middle">问题定位到</text>
+<text x="292.5" y="142" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="middle">具体节点</text>
+<path d="M372 117H388" fill="none" stroke="#9a958a" stroke-width="1.25" marker-end="url(#arrow)"/>
+<rect x="390" y="74" width="155" height="86" rx="8" fill="#e2ece9" stroke="#0f5b57" stroke-width="2"/>
+<text x="467.5" y="100" font-size="13.5" font-weight="600" fill="#0f5b57" text-anchor="middle">责任人接管</text>
+<text x="467.5" y="124" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="middle">节点责任人</text>
+<text x="467.5" y="142" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="middle">立即接手</text>
+<path d="M547 117H563" fill="none" stroke="#9a958a" stroke-width="1.25" marker-end="url(#arrow)"/>
+<rect x="565" y="74" width="155" height="86" rx="8" fill="#ffffff" stroke="#9a958a" stroke-width="1.25"/>
+<text x="642.5" y="100" font-size="13.5" font-weight="600" fill="#1b1d22" text-anchor="middle">同一标准</text>
+<text x="642.5" y="124" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="middle">按同一质量</text>
+<text x="642.5" y="142" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="middle">标准完成工作</text>
+<rect x="24" y="186" width="712" height="136" rx="8" fill="#efeadf" stroke="#9a958a" stroke-width="1.25"/>
+<text x="40" y="210" font-size="12" font-weight="600" fill="#5b5f68" text-anchor="start">在工作流中</text>
+<rect x="40" y="222" width="200" height="62" rx="8" fill="#ffffff" stroke="#9a958a" stroke-width="1.25"/>
+<text x="140" y="248" font-size="13" font-weight="600" fill="#1b1d22" text-anchor="middle">上游节点</text>
+<text x="140" y="268" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="middle">照常运行</text>
+<path d="M242 253H278" fill="none" stroke="#9a958a" stroke-width="1.25" marker-end="url(#arrow)"/>
+<rect x="280" y="222" width="200" height="62" rx="8" fill="#e2ece9" stroke="#0f5b57" stroke-width="2"/>
+<text x="380" y="248" font-size="13" font-weight="600" fill="#0f5b57" text-anchor="middle">故障节点</text>
+<text x="380" y="268" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="middle">由责任人执行</text>
+<path d="M482 253H518" fill="none" stroke="#9a958a" stroke-width="1.25" marker-end="url(#arrow)"/>
+<rect x="520" y="222" width="200" height="62" rx="8" fill="#ffffff" stroke="#9a958a" stroke-width="1.25"/>
+<text x="620" y="248" font-size="13" font-weight="600" fill="#1b1d22" text-anchor="middle">下游节点</text>
+<text x="620" y="268" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="middle">输入不变</text>
+<path d="M467.5 162V220" fill="none" stroke="#0f5b57" stroke-width="1.25" marker-end="url(#arrow-acc)" stroke-dasharray="4 3"/>
+<text x="380" y="308" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="middle">失败被限定在一个节点内，业务照常运行</text>
+</svg>

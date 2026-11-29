@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 306" role="img" aria-label="节点由人到AI，凭证据推进，随时可回退" font-family="-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif">
+<title>节点由人到AI，凭证据推进，随时可回退</title>
+<rect width="760" height="306" rx="14" fill="#fffdf8"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9a958a"/></marker><marker id="arrow-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f5b57"/></marker></defs>
+<text x="24" y="34" font-size="16" font-weight="600" fill="#1b1d22" text-anchor="start">节点由人到AI，凭证据推进，随时可回退</text>
+<text x="24" y="54" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="start">同一个节点的四个阶段，始终以同一套质量标准衡量</text>
+<path d="M642.5 108V88H467.5V106" fill="none" stroke="#0f5b57" stroke-width="1.25" marker-end="url(#arrow-acc)" stroke-dasharray="4 3"/>
+<text x="555.0" y="80" font-size="11.5" font-weight="400" fill="#0f5b57" text-anchor="middle">低于标准：回退到上一阶段</text>
+<rect x="40" y="108" width="155" height="120" rx="8" fill="#ffffff" stroke="#9a958a" stroke-width="1.25"/>
+<text x="54" y="134" font-size="13.5" font-weight="600" fill="#0f5b57" text-anchor="start">1. 人工执行</text>
+<text x="54" y="154" font-size="12" font-weight="600" fill="#1b1d22" text-anchor="start">建立基线</text>
+<line x1="54" x2="181" y1="168" y2="168" stroke="#ddd6c7"/>
+<text x="54" y="190" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="start">由人完成工作，</text>
+<text x="54" y="208" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="start">记录绩效指标</text>
+<path d="M197 168H213" fill="none" stroke="#9a958a" stroke-width="1.25" marker-end="url(#arrow)"/>
+<rect x="215" y="108" width="155" height="120" rx="8" fill="#ffffff" stroke="#9a958a" stroke-width="1.25"/>
+<text x="229" y="134" font-size="13.5" font-weight="600" fill="#0f5b57" text-anchor="start">2. AI辅助</text>
+<text x="229" y="154" font-size="12" font-weight="600" fill="#1b1d22" text-anchor="start">人负责</text>
+<line x1="229" x2="356" y1="168" y2="168" stroke="#ddd6c7"/>
+<text x="229" y="190" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="start">AI出初稿，</text>
+<text x="229" y="208" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="start">人审核后交付</text>
+<path d="M372 168H388" fill="none" stroke="#9a958a" stroke-width="1.25" marker-end="url(#arrow)"/>
+<rect x="390" y="108" width="155" height="120" rx="8" fill="#ffffff" stroke="#9a958a" stroke-width="1.25"/>
+<text x="404" y="134" font-size="13.5" font-weight="600" fill="#0f5b57" text-anchor="start">3. AI执行</text>
+<text x="404" y="154" font-size="12" font-weight="600" fill="#1b1d22" text-anchor="start">人抽检</text>
+<line x1="404" x2="531" y1="168" y2="168" stroke="#ddd6c7"/>
+<text x="404" y="190" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="start">AI主导，</text>
+<text x="404" y="208" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="start">异常交给人处理</text>
+<path d="M547 168H563" fill="none" stroke="#9a958a" stroke-width="1.25" marker-end="url(#arrow)"/>
+<rect x="565" y="108" width="155" height="120" rx="8" fill="#e2ece9" stroke="#0f5b57" stroke-width="2"/>
+<text x="579" y="134" font-size="13.5" font-weight="600" fill="#0f5b57" text-anchor="start">4. AI承担</text>
+<text x="579" y="154" font-size="12" font-weight="600" fill="#1b1d22" text-anchor="start">持续监测</text>
+<line x1="579" x2="706" y1="168" y2="168" stroke="#ddd6c7"/>
+<text x="579" y="190" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="start">指标持续跟踪，</text>
+<text x="579" y="208" font-size="11.5" font-weight="400" fill="#5b5f68" text-anchor="start">下降即告警</text>
+<rect x="40" y="246" width="680" height="36" rx="8" fill="#efeadf" stroke="#9a958a" stroke-width="1"/>
+<text x="380" y="269" font-size="12.5" font-weight="600" fill="#1b1d22" text-anchor="middle">每一次前进或回退，都由同一套质量标准决定</text>
+</svg>
