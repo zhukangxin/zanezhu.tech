@@ -3,6 +3,11 @@ site_url: "https://zanezhu.tech"
 default_lang: "en"        # 英文版在根目录 /，中文版在 /zh/
 languages: ["en", "zh"]
 
+# ICP 备案信息（中国大陆站点需在页脚展示，留空则不显示）
+icp:
+  number: "沪ICP备18019487号-2"
+  url: "https://beian.miit.gov.cn/"
+
 # 搜索引擎验证码（可选）：在 Google / Bing / 百度站长平台拿到后填进来
 google_site_verification: ""
 bing_site_verification: ""

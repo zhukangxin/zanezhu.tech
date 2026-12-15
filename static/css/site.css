@@ -202,6 +202,10 @@ ul.plain { padding-left: 18px; margin: 0; color: var(--ink-2); }
 .footer-inner .muted { margin: 4px 0 0; font-size: 15px; }
 .footer-links { list-style: none; padding: 0; margin: 0; display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; }
 .footer-meta { font-size: 13px; margin-top: 28px; }
+/* ICP 备案号：页脚居中，移动端同样居中展示 */
+.footer-icp { margin-top: 6px; text-align: center; font-size: 13px; line-height: 1.6; }
+.footer-icp a { color: var(--muted); text-decoration: none; padding: 2px 4px; }
+.footer-icp a:hover, .footer-icp a:focus-visible { color: var(--ink); text-decoration: underline; }
 .notfound { padding-bottom: 96px; }
 
 /* responsive */

@@ -75,6 +75,18 @@ repo: YOUR_GITHUB_USERNAME/zanezhu.tech
 
 一般 3–14 天后，搜索 "Kangxin Zhu"、"Zane Zhu" 或 "朱康辛" 就能看到网站。
 
+### 第 7 步：页脚 ICP 备案号
+
+中国大陆解析的站点需要在页面底部展示 ICP 备案号。备案号写在 `data/site.yaml`：
+
+```yaml
+icp:
+  number: "沪ICP备18019487号-2"
+  url: "https://beian.miit.gov.cn/"
+```
+
+模板里由 `templates/base.html` 的 `.footer-icp` 输出，居中显示、手机上同样居中，链接指向工信部备案官网并且在新标签页打开。把 `number` 留空即整行都不显示（备案号注销或换域名时用）。样式在 `static/css/site.css` 的 `.footer-icp` 里，字号 13px，颜色跟随正文灰阶。
+
 ---
 
 ## 二、日常维护（都在 zanezhu.tech/admin 完成）

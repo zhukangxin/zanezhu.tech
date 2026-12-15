@@ -70,6 +70,11 @@
       </ul>
     </div>
     <div class="wrap footer-meta muted">© {{ year }} {{ p(profile, 'name', lang) }} · {{ ui.footer_note }}</div>
+    {% if site.icp and site.icp.number %}
+    <div class="wrap footer-icp">
+      <a href="{{ site.icp.url or 'https://beian.miit.gov.cn/' }}" target="_blank" rel="noopener nofollow">{{ site.icp.number }}</a>
+    </div>
+    {% endif %}
   </footer>
 </body>
 </html>
