@@ -341,10 +341,46 @@ def main():
         "User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: {}/sitemap.xml\n".format(base_url),
         encoding="utf-8")
 
+    # 最后一道检查：确认每个生成的 html 都带备案号
+    ensure_icp(site)
+    missing = [f.relative_to(DIST).as_posix() for f in DIST.rglob("*.html")
+               if (site.get("icp") or {}).get("number") and
+               site["icp"]["number"] not in f.read_text(encoding="utf-8")]
+    if missing:
+        raise SystemExit("备案号缺失的页面: " + ", ".join(missing))
+
     n_pages = len(sitemap)
     print("Built {} pages, {} articles, {} updates -> {}".format(
         n_pages, sum(len(v) for v in articles.values()),
         sum(len(v) for v in updates.values()), DIST))
+
+
+# ---------------------------------------------------------------- ICP 备案兜底
+def ensure_icp(site):
+    """兜底：所有生成的 .html 都必须带备案号。
+
+    正常页面由 templates/base.html 的页脚输出；这里只补那些没有走 base
+    模板的页面（例如 /admin 后台），避免以后新增独立页面时漏掉备案信息。
+    已经含备案号的页面不做任何改动。
+    """
+    icp = site.get("icp") or {}
+    number = (icp.get("number") or "").strip()
+    if not number:
+        return []
+    url = (icp.get("url") or "https://beian.miit.gov.cn/").strip()
+    block = ('  <div class="wrap footer-icp"><a href="{}" target="_blank" '
+             'rel="noopener nofollow">{}</a></div>\n').format(
+                 html.escape(url), html.escape(number))
+    patched = []
+    for f in sorted(DIST.rglob("*.html")):
+        text = f.read_text(encoding="utf-8")
+        if number in text or "</body>" not in text:
+            continue
+        f.write_text(text.replace("</body>", block + "</body>", 1), encoding="utf-8")
+        patched.append(f.relative_to(DIST).as_posix())
+    if patched:
+        print("ICP 备案号已补写到: " + ", ".join(patched))
+    return patched
 
 
 if __name__ == "__main__":

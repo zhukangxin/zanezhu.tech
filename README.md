@@ -87,6 +87,14 @@ icp:
 
 模板里由 `templates/base.html` 的 `.footer-icp` 输出，居中显示、手机上同样居中，链接指向工信部备案官网并且在新标签页打开。把 `number` 留空即整行都不显示（备案号注销或换域名时用）。样式在 `static/css/site.css` 的 `.footer-icp` 里，字号 13px，颜色跟随正文灰阶。
 
+`build.py` 末尾还有一道兜底：构建完会检查 `dist/` 里每个 `.html`，凡是没走 `base.html` 的页面（如 `/admin` 后台）自动补上同样的备案号区块；仍有页面缺失就直接报错退出，避免以后新增独立页面时漏掉。想核对线上效果，可以：
+
+```bash
+grep -rl "沪ICP备" dist --include=*.html | wc -l   # 应等于 dist 里 html 的总数
+```
+
+注意链接只能指向工信部备案系统首页 `https://beian.miit.gov.cn/`：该系统的查询是表单提交 + SPA 路由，`#/Integrated/recordQuery` 这类"结果页"地址会被重定向回首页，无法带着域名直达查询结果。要一键看到本站备案信息，需要在站内另做一个备案信息页，再从页脚链过去。
+
 ---
 
 ## 二、日常维护（都在 zanezhu.tech/admin 完成）
