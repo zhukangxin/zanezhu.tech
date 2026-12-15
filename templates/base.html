@@ -30,7 +30,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#16181c" media="(prefers-color-scheme: dark)">
-  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/site.css?v={{ css_ver }}">
   {% for ld in json_ld or [] %}
   <script type="application/ld+json">{{ ld | tojson_raw | safe }}</script>
   {% endfor %}
@@ -71,8 +71,8 @@
     </div>
     <div class="wrap footer-meta muted">© {{ year }} {{ p(profile, 'name', lang) }} · {{ ui.footer_note }}</div>
     {% if site.icp and site.icp.number %}
-    <div class="wrap footer-icp">
-      <a href="{{ site.icp.url or 'https://beian.miit.gov.cn/' }}" target="_blank" rel="noopener nofollow">{{ site.icp.number }}</a>
+    <div class="wrap footer-icp" style="text-align:center;width:100%;">
+      <a href="{{ site.icp.url or 'https://beian.miit.gov.cn/' }}" target="_blank" rel="noopener nofollow" style="display:inline-block">{{ site.icp.number }}</a>
     </div>
     {% endif %}
   </footer>

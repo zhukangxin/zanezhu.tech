@@ -12,6 +12,7 @@ Netlify 每次检测到 GitHub 有更新时会自动运行:  python build.py
 """
 
 import datetime as dt
+import hashlib
 import html
 import json
 import os
@@ -157,6 +158,8 @@ def main():
 
     sitemap = []  # (path, {lang: path}, lastmod)
     build_date = dt.date.today()
+    # CSS 版本号：内容一变 URL 就变，避免浏览器/CDN 继续用旧样式（备案号居中就依赖新样式）
+    css_ver = hashlib.md5((ROOT / "static" / "css" / "site.css").read_bytes()).hexdigest()[:10]
 
     def write(path, content):
         out = DIST / path.lstrip("/")
@@ -174,7 +177,7 @@ def main():
             v = obj.get(key, "")
         return v
 
-    env.globals.update(p=p, fmt_period=fmt_period)
+    env.globals.update(p=p, fmt_period=fmt_period, css_ver=css_ver)
 
     for lang in langs:
         ui = site["ui"][lang]
@@ -368,8 +371,9 @@ def ensure_icp(site):
     if not number:
         return []
     url = (icp.get("url") or "https://beian.miit.gov.cn/").strip()
-    block = ('  <div class="wrap footer-icp"><a href="{}" target="_blank" '
-             'rel="noopener nofollow">{}</a></div>\n').format(
+    block = ('  <div class="wrap footer-icp" style="text-align:center;width:100%;">'
+             '<a href="{}" target="_blank" rel="noopener nofollow" '
+             'style="display:inline-block">{}</a></div>\n').format(
                  html.escape(url), html.escape(number))
     patched = []
     for f in sorted(DIST.rglob("*.html")):
